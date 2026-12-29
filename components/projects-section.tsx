@@ -41,6 +41,25 @@ const projects = [
     deploy: '#',
     source: 'https://github.com/andrei12225/logicalexpressions',
   },
+  {
+    code: 'LOG-005',
+    title: 'NetCheck',
+    description:
+      'A home network security tool built by a team of 5 in 24 hours at SmartHack 2026. It uses nmap to find devices and open ports, explains each problem in plain language and shows how to fix it.',
+    stack: ['Python', 'FastAPI', 'React', 'Nmap'],
+    deploy: '#',
+    // The repository is private for now, so there is no source link.
+    source: null,
+  },
+  {
+    code: 'LOG-006',
+    title: 'BlobLabyrinth',
+    description:
+      'A maze exploration game made with a teammate. It features a randomly generated maze, collision detection and a modular, object-oriented architecture.',
+    stack: ['C++', 'OpenGL'],
+    deploy: '#',
+    source: 'https://github.com/Meanderingg/BlobLabirynth',
+  },
 ]
 
 export function ProjectsSection() {
@@ -53,7 +72,7 @@ export function ProjectsSection() {
         <SectionLabel
           index="03"
           title="Mission Logs"
-          status="3 files declassified"
+          status={`${projects.length} files declassified`}
         />
 
         <ul className="mt-10 grid gap-6 md:grid-cols-3">
@@ -109,16 +128,18 @@ export function ProjectsSection() {
                       Deploy
                       <span className="sr-only">{project.title} live site</span>
                     </a> */}
-                    <a
-                      href={project.source}
-                      className="clip-hud-sm flex flex-1 items-center justify-center gap-2 border border-border bg-secondary/50 px-3 py-2.5 font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground transition-colors hover:border-primary/40 hover:text-foreground focus-visible:text-foreground focus-visible:outline-none"
-                    >
-                      <GitBranch className="size-3.5" aria-hidden="true" />
-                      Source
-                      <span className="sr-only">
-                        {project.title} source code on GitHub
-                      </span>
-                    </a>
+                    {project.source && (
+                      <a
+                        href={project.source}
+                        className="clip-hud-sm flex flex-1 items-center justify-center gap-2 border border-border bg-secondary/50 px-3 py-2.5 font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground transition-colors hover:border-primary/40 hover:text-foreground focus-visible:text-foreground focus-visible:outline-none"
+                      >
+                        <GitBranch className="size-3.5" aria-hidden="true" />
+                        Source
+                        <span className="sr-only">
+                          {project.title} source code on GitHub
+                        </span>
+                      </a>
+                    )}
                   </div>
                 </div>
               </Panel>
