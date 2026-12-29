@@ -48,8 +48,8 @@ const projects = [
       'A home network security tool built by a team of 5 in 24 hours at SmartHack 2026. It uses nmap to find devices and open ports, explains each problem in plain language and shows how to fix it.',
     stack: ['Python', 'FastAPI', 'React', 'Nmap'],
     deploy: '#',
-    // The repository is private for now, so there is no source link.
-    source: null,
+    source:
+      'https://github.com/EDward1101-bit/Smarthack2026-NetworkSecurityTool-JsonDerulo',
   },
   {
     code: 'LOG-006',
