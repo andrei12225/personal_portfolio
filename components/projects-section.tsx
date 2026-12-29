@@ -19,7 +19,7 @@ const projects = [
     title: 'StudyStash',
     description:
       'A website that allows users to store notes (for example, for university) and files of various types. It can also be used to convert images into PDF documents',
-    stack: ['Next.JS', 'Supabase'],
+    stack: ['Next.JS', 'SQLite', 'Drizzle'],
     deploy: '#',
     source: 'https://github.com/andrei12225/study_stash',
   },
@@ -27,10 +27,10 @@ const projects = [
     code: 'LOG-003',
     title: 'MelodyShare',
     description:
-      'A desktop application that allows users to authenticate with Spotify and view statistics and insights about their listening habits. It also includes a real-time chat feature powered by WebSockets.',
-    stack: ['Tauri', 'Supabase', 'Next.JS'],
+      'A web application that allows users to authenticate with Spotify and view statistics and insights about their listening habits. It also includes a friends system and a real-time chat powered by Server-Sent Events.',
+    stack: ['Next.JS', 'PostgreSQL', 'Docker'],
     deploy: '#',
-    source: 'https://github.com/andrei12225/melodyshare-desktop',
+    source: 'https://github.com/andrei12225/melodyshare',
   },
   {
     code: 'LOG-004',
